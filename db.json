@@ -1,0 +1,67 @@
+{
+  "transactions": [
+    {
+      "id": "5",
+      "propertyId": "EARTHY ESCAPE",
+      "date": "2024-01-25",
+      "amount": 1200,
+      "type": "EXPENSE",
+      "category": "Staff",
+      "description": "Cleaning Staff Payment"
+    },
+    {
+      "id": "462796ac-1b77-4a9d-951c-3fb92197e2e2",
+      "propertyId": "MILLENNIUM",
+      "type": "EXPENSE",
+      "date": "2026-01-20",
+      "category": "Food",
+      "amount": 5000,
+      "description": "nthg"
+    },
+    {
+      "id": "b3835459-2524-4263-81d6-96547239ed15",
+      "propertyId": "EARTHY ESCAPE",
+      "type": "EXPENSE",
+      "date": "2026-01-20",
+      "category": "Maintenance",
+      "amount": 6000,
+      "description": "nthg"
+    },
+    {
+      "id": "fb3166cf-f5b4-4c4c-9ea1-68bbfd0cf153",
+      "propertyId": "EARTHY ESCAPE",
+      "type": "INCOME",
+      "date": "2026-01-20",
+      "category": "Bonus",
+      "amount": 1000,
+      "description": "Signal test"
+    },
+    {
+      "id": "096f33c2-051b-4f2c-a860-86c7f8f78568",
+      "propertyId": "MILLENNIUM",
+      "type": "EXPENSE",
+      "date": "2026-01-20",
+      "category": "Hardware",
+      "amount": 500.01,
+      "description": "Expense test"
+    },
+    {
+      "id": "810a4b14-dc45-4678-a014-9492e4947df9",
+      "propertyId": "EARTHY ESCAPE",
+      "type": "INCOME",
+      "date": "2026-01-21",
+      "category": "Billing Details",
+      "amount": 500000,
+      "description": "Nthg"
+    },
+    {
+      "id": "0b778dad-ef8a-4799-bb76-2ee6f3dd9b23",
+      "propertyId": "MILLENNIUM",
+      "type": "INCOME",
+      "date": "2026-01-21",
+      "category": "Rent",
+      "amount": 80000,
+      "description": "Rent allowances"
+    }
+  ]
+}
